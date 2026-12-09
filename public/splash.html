@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>ChessMorph</title>
+    <link rel="modulepreload" href="splash.js">
+    <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #1a1a1f; }
+  video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* fills the frame, crops the edges */
+    object-position: center;  /* crop around the middle */
+  }
+  .overlay {
+    position: fixed;
+    inset: auto 0 0 0;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: linear-gradient(transparent, rgba(0,0,0,0.6));
+  }
+  button {
+    font-size: 1.25rem;
+    padding: 0.7rem 2rem;
+    border: 0;
+    border-radius: 999px;
+    background: #42cafd;
+    color: #fff;
+    cursor: pointer;
+    }
+    </style>
+  </head>
+  <body>
+    <main>
+<video src="splash.mp4" poster="splash.jpg" autoplay muted loop playsinline></video>
+<div class="overlay">
+  <button id="play" type="button">Play today's puzzle</button>
+</div>
+    </main>
+    <script src="splash.js" type="module"></script>
+  </body>
+</html>
