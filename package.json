@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@devvit/web": "^0.13.5",
+    "@devvit/web": "^0.15.7",
     "@types/node": "24.19.4",
     "devvit": "^1.0.0",
     "esbuild": "0.28.2",
