@@ -21,7 +21,7 @@
     "watch:server": "npm run build:server -- --watch=forever"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.12",
     "@devvit/web": "^0.13.5",
     "@types/node": "24.19.4",
     "devvit": "^1.0.0",
